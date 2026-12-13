@@ -1,0 +1,417 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:36:14,223 [    INFO] Validating 385 files
+2026-12-13 06:36:24,953 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:25,567 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:27,045 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:27,652 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:28,079 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:28,144 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:28,179 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:28,211 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:36:31,855 [    INFO] [1/385] sub-763590/sub-763590_ses-763590-2025-05-02-11-07-09_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:33,171 [    INFO] [2/385] sub-763590/sub-763590_ses-763590-2025-05-01-10-59-18_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:33,444 [    INFO] [3/385] sub-754895/sub-754895_ses-754895-2025-01-03-16-09-32_behavior+fib.nwb: OK
+2026-12-13 06:36:33,776 [    INFO] [4/385] sub-754895/sub-754895_ses-754895-2025-01-02-15-15-18_behavior+fib.nwb: OK
+2026-12-13 06:36:33,815 [    INFO] [5/385] sub-754895/sub-754895_ses-754895-2025-01-09-15-08-04_behavior+fib.nwb: OK
+2026-12-13 06:36:34,293 [    INFO] [6/385] sub-754895/sub-754895_ses-754895-2025-01-06-14-47-04_behavior+fib.nwb: OK
+2026-12-13 06:36:34,500 [    INFO] [7/385] sub-754895/sub-754895_ses-754895-2025-01-04-15-19-09_behavior+fib.nwb: OK
+2026-12-13 06:36:34,504 [    INFO] [8/385] sub-754895/sub-754895_ses-754895-2024-12-31-19-19-16_behavior+fib.nwb: OK
+2026-12-13 06:36:41,328 [    INFO] [9/385] sub-751004/sub-751004_ses-751004-2024-12-19-11-50-37_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:41,473 [    INFO] [10/385] sub-754895/sub-754895_ses-754895-2025-01-07-13-05-29_behavior+fib.nwb: OK
+2026-12-13 06:36:44,296 [    INFO] [11/385] sub-754897/sub-754897_ses-754897-2025-03-12-12-23-15_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:44,403 [    INFO] [12/385] sub-751004/sub-751004_ses-751004-2024-12-22-13-09-17_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:44,453 [    INFO] [13/385] sub-751004/sub-751004_ses-751004-2024-12-23-14-20-03_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:44,523 [    INFO] [14/385] sub-751004/sub-751004_ses-751004-2024-12-20-13-26-11_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:44,715 [    INFO] [15/385] sub-754897/sub-754897_ses-754897-2025-03-13-11-20-42_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:45,311 [    INFO] [16/385] sub-751004/sub-751004_ses-751004-2024-12-21-13-28-28_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:48,012 [    INFO] [17/385] sub-717263/sub-717263_ses-717263-2024-07-25-10-02-21_behavior.nwb: OK
+2026-12-13 06:36:50,821 [    INFO] [18/385] sub-717263/sub-717263_ses-717263-2024-07-23-11-46-42_behavior.nwb: OK
+2026-12-13 06:36:51,314 [    INFO] [19/385] sub-717263/sub-717263_ses-717263-2024-07-24-10-40-05_behavior.nwb: OK
+2026-12-13 06:36:51,558 [    INFO] [20/385] sub-754897/sub-754897_ses-754897-2025-03-14-11-28-53_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:52,760 [    INFO] [21/385] sub-754897/sub-754897_ses-754897-2025-03-11-12-07-41_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:54,656 [    INFO] [22/385] sub-791691/sub-791691_ses-791691-2025-06-26-13-39-26_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:55,891 [    INFO] [23/385] sub-791691/sub-791691_ses-791691-2025-06-24-13-21-29_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:56,046 [    INFO] [24/385] sub-791691/sub-791691_ses-791691-2025-06-25-14-06-10_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:56,754 [    INFO] [25/385] sub-791691/sub-791691_ses-791691-2025-06-27-13-54-30_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:36:59,208 [    INFO] [26/385] sub-717259/sub-717259_ses-717259-2024-06-26-10-23-07_behavior.nwb: OK
+2026-12-13 06:37:00,148 [    INFO] [27/385] sub-717259/sub-717259_ses-717259-2024-06-25-10-09-25_behavior.nwb: OK
+2026-12-13 06:37:00,783 [    INFO] [28/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-21-17-03-09_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:01,728 [    INFO] [29/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-21-17-37-00_behavior.nwb: OK
+2026-12-13 06:37:02,324 [    INFO] [30/385] sub-752014/sub-752014_ses-752014-2025-03-26-11-18-57_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:02,417 [    INFO] [31/385] sub-717259/sub-717259_ses-717259-2024-06-28-11-17-19_behavior.nwb: OK
+2026-12-13 06:37:02,873 [    INFO] [32/385] sub-752014/sub-752014_ses-752014-2025-03-25-12-09-20_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:03,160 [    INFO] [33/385] sub-752014/sub-752014_ses-752014-2025-03-28-11-04-59_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:05,097 [    INFO] [34/385] sub-752014/sub-752014_ses-752014-2025-03-27-12-03-59_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:05,117 [    INFO] [35/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-26-18-08-01_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:05,895 [    INFO] [36/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-29-16-18-51_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:06,223 [    INFO] [37/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-30-16-57-26_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:08,738 [    INFO] [38/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-29-17-48-18_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:08,830 [    INFO] [39/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-20-15-49-57_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:08,905 [    INFO] [40/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-14-16-04-22_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:09,440 [    INFO] [41/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-18-18-32-58_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:09,443 [    INFO] [42/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-24-16-48-52_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:09,485 [    INFO] [43/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-06-16-13-38_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:09,571 [    INFO] [44/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-22-16-25-00_behavior.nwb: OK
+2026-12-13 06:37:09,676 [    INFO] [45/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-28-16-35-50_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:11,776 [    INFO] [46/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-18-17-39-19_behavior.nwb: OK
+2026-12-13 06:37:12,090 [    INFO] [47/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-11-17-44-56_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:12,582 [    INFO] [48/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-27-18-19-52_behavior.nwb: OK
+2026-12-13 06:37:12,926 [    INFO] [49/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-08-18-01-30_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:13,074 [    INFO] [50/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-07-16-47-22_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:13,259 [    INFO] [51/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-19-17-52-45_behavior.nwb: OK
+2026-12-13 06:37:13,522 [    INFO] [52/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-16-17-08-59_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:13,842 [    INFO] [53/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-27-18-20-45_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:15,272 [    INFO] [54/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-22-17-35-53_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:16,238 [    INFO] [55/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-25-17-12-27_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:16,290 [    INFO] [56/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-04-17-43-18_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:16,690 [    INFO] [57/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-25-17-45-36_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:16,821 [    INFO] [58/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-19-18-31-40_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:17,286 [    INFO] [59/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-30-17-06-18_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:17,649 [    INFO] [60/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-02-17-53-41_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:17,727 [    INFO] [61/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-17-16-50-25_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:19,201 [    INFO] [62/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-03-18-50-29_behavior.nwb: OK
+2026-12-13 06:37:19,330 [    INFO] [63/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-17-16-00-53_behavior.nwb: OK
+2026-12-13 06:37:20,284 [    INFO] [64/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-20-18-03-26_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:20,483 [    INFO] [65/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-09-18-19-29_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:20,801 [    INFO] [66/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-10-18-01-14_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:21,222 [    INFO] [67/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-16-15-30-00_behavior.nwb: OK
+2026-12-13 06:37:21,774 [    INFO] [68/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-28-16-35-51_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:22,343 [    INFO] [69/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-31-17-15-48_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:22,937 [    INFO] [70/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-15-16-45-44_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:23,538 [    INFO] [71/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-05-18-01-32_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:24,077 [    INFO] [72/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-24-17-24-09_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:24,435 [    INFO] [73/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-13-18-14-05_behavior.nwb: OK
+2026-12-13 06:37:24,496 [    INFO] [74/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-12-17-26-54_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:24,730 [    INFO] [75/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-26-17-28-33_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:25,243 [    INFO] [76/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-05-01-18-28-14_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:26,661 [    INFO] [77/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-01-16-38-03_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:26,663 [    INFO] [78/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-03-23-16-08-12_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:26,820 [    INFO] [79/385] sub-ZS061/sub-ZS061_ses-ZS061-2021-04-23-16-13-13_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:34,353 [    INFO] [80/385] sub-761038/sub-761038_ses-761038-2025-04-15-10-25-11_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:34,541 [    INFO] [81/385] sub-782394/sub-782394_ses-782394-2025-04-25-11-13-21_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:34,728 [    INFO] [82/385] sub-761038/sub-761038_ses-761038-2025-04-16-10-39-10_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:36,161 [    INFO] [83/385] sub-761038/sub-761038_ses-761038-2025-04-17-11-03-16_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:36,406 [    INFO] [84/385] sub-782394/sub-782394_ses-782394-2025-04-22-10-53-28_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:36,446 [    INFO] [85/385] sub-782394/sub-782394_ses-782394-2025-04-24-12-07-34_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:36,566 [    INFO] [86/385] sub-761038/sub-761038_ses-761038-2025-04-18-12-37-39_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:37,499 [    INFO] [87/385] sub-782394/sub-782394_ses-782394-2025-04-23-10-51-17_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:37:44,441 [    INFO] [88/385] sub-699461/sub-699461_ses-699461-2023-12-18-11-13-29_behavior+fib.nwb: OK
+2026-12-13 06:37:44,579 [    INFO] [89/385] sub-699461/sub-699461_ses-699461-2023-12-17-16-36-41_behavior+fib.nwb: OK
+2026-12-13 06:37:45,107 [    INFO] [90/385] sub-699461/sub-699461_ses-699461-2023-12-19-11-14-31_behavior+fib.nwb: OK
+2026-12-13 06:37:47,273 [    INFO] [91/385] sub-699461/sub-699461_ses-699461-2024-01-05-09-56-43_behavior+fib.nwb: OK
+2026-12-13 06:37:47,776 [    INFO] [92/385] sub-699461/sub-699461_ses-699461-2024-01-16-10-21-19_behavior+fib.nwb: OK
+2026-12-13 06:37:48,043 [    INFO] [93/385] sub-699461/sub-699461_ses-699461-2024-01-07-11-08-00_behavior+fib.nwb: OK
+2026-12-13 06:37:48,346 [    INFO] [94/385] sub-699461/sub-699461_ses-699461-2024-01-06-12-15-46_behavior+fib.nwb: OK
+2026-12-13 06:37:48,436 [    INFO] [95/385] sub-699461/sub-699461_ses-699461-2024-01-02-11-04-31_behavior+fib.nwb: OK
+2026-12-13 06:37:55,330 [    INFO] [96/385] sub-699461/sub-699461_ses-699461-2023-12-22-09-00-05_behavior+fib.nwb: OK
+2026-12-13 06:37:55,834 [    INFO] [97/385] sub-699461/sub-699461_ses-699461-2024-01-03-10-39-12_behavior+fib.nwb: OK
+2026-12-13 06:37:56,162 [    INFO] [98/385] sub-699461/sub-699461_ses-699461-2024-01-04-09-43-43_behavior+fib.nwb: OK
+2026-12-13 06:37:57,451 [    INFO] [99/385] sub-699461/sub-699461_ses-699461-2023-12-20-09-12-11_behavior+fib.nwb: OK
+2026-12-13 06:37:59,001 [    INFO] [100/385] sub-749472/sub-749472_ses-749472-2025-01-01-16-22-33_behavior+fib.nwb: OK
+2026-12-13 06:37:59,087 [    INFO] [101/385] sub-749472/sub-749472_ses-749472-2024-12-31-18-19-20_behavior+fib.nwb: OK
+2026-12-13 06:37:59,188 [    INFO] [102/385] sub-699461/sub-699461_ses-699461-2024-01-17-08-56-16_behavior+fib.nwb: OK
+2026-12-13 06:37:59,389 [    INFO] [103/385] sub-749472/sub-749472_ses-749472-2024-12-28-18-37-02_behavior+fib.nwb: OK
+2026-12-13 06:38:05,551 [    INFO] [104/385] sub-749472/sub-749472_ses-749472-2025-01-03-15-11-09_behavior+fib.nwb: OK
+2026-12-13 06:38:06,694 [    INFO] [105/385] sub-749472/sub-749472_ses-749472-2025-01-06-13-14-52_behavior+fib.nwb: OK
+2026-12-13 06:38:06,840 [    INFO] [106/385] sub-749472/sub-749472_ses-749472-2025-01-04-14-13-30_behavior+fib.nwb: OK
+2026-12-13 06:38:07,096 [    INFO] [107/385] sub-749472/sub-749472_ses-749472-2024-12-30-14-44-06_behavior+fib.nwb: OK
+2026-12-13 06:38:08,626 [    INFO] [108/385] sub-749472/sub-749472_ses-749472-2025-01-08-13-43-07_behavior+fib.nwb: OK
+2026-12-13 06:38:10,344 [    INFO] [109/385] sub-754898/sub-754898_ses-754898-2025-01-02-17-54-29_behavior+fib.nwb: OK
+2026-12-13 06:38:10,356 [    INFO] [110/385] sub-754898/sub-754898_ses-754898-2025-01-08-17-48-59_behavior+fib.nwb: OK
+2026-12-13 06:38:10,560 [    INFO] [111/385] sub-749472/sub-749472_ses-749472-2025-01-09-13-56-02_behavior+fib.nwb: OK
+2026-12-13 06:38:15,333 [    INFO] [112/385] sub-754898/sub-754898_ses-754898-2025-01-06-17-49-54_behavior+fib.nwb: OK
+2026-12-13 06:38:16,870 [    INFO] [113/385] sub-754898/sub-754898_ses-754898-2025-01-07-17-35-38_behavior+fib.nwb: OK
+2026-12-13 06:38:17,831 [    INFO] [114/385] sub-754898/sub-754898_ses-754898-2025-01-09-17-44-04_behavior+fib.nwb: OK
+2026-12-13 06:38:18,374 [    INFO] [115/385] sub-754898/sub-754898_ses-754898-2025-01-04-18-49-39_behavior+fib.nwb: OK
+2026-12-13 06:38:19,379 [    INFO] [116/385] sub-754898/sub-754898_ses-754898-2024-12-30-17-40-08_behavior+fib.nwb: OK
+2026-12-13 06:38:20,557 [    INFO] [117/385] sub-754898/sub-754898_ses-754898-2025-01-01-20-40-03_behavior+fib.nwb: OK
+2026-12-13 06:38:21,012 [    INFO] [118/385] sub-754898/sub-754898_ses-754898-2024-12-28-19-23-45_behavior+fib.nwb: OK
+2026-12-13 06:38:21,612 [    INFO] [119/385] sub-754898/sub-754898_ses-754898-2024-12-26-16-22-54_behavior+fib.nwb: OK
+2026-12-13 06:38:26,554 [    INFO] [120/385] sub-751769/sub-751769_ses-751769-2025-01-17-11-37-39_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:27,568 [    INFO] [121/385] sub-672850/sub-672850_ses-672850-2023-07-10-18-13-18_behavior+fib.nwb: OK
+2026-12-13 06:38:27,821 [    INFO] [122/385] sub-751769/sub-751769_ses-751769-2025-01-16-11-32-05_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:28,644 [    INFO] [123/385] sub-672850/sub-672850_ses-672850-2023-07-12-19-10-01_behavior+fib.nwb: OK
+2026-12-13 06:38:29,457 [    INFO] [124/385] sub-751769/sub-751769_ses-751769-2025-01-18-10-15-25_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:30,753 [    INFO] [125/385] sub-672850/sub-672850_ses-672850-2023-07-01-20-36-42_behavior+fib.nwb: OK
+2026-12-13 06:38:31,167 [    INFO] [126/385] sub-672850/sub-672850_ses-672850-2023-06-24-18-44-33_behavior+fib.nwb: OK
+2026-12-13 06:38:31,417 [    INFO] [127/385] sub-672850/sub-672850_ses-672850-2023-06-25-15-46-13_behavior+fib.nwb: OK
+2026-12-13 06:38:36,448 [    INFO] [128/385] sub-672850/sub-672850_ses-672850-2023-07-06-18-10-32_behavior+fib.nwb: OK
+2026-12-13 06:38:37,825 [    INFO] [129/385] sub-672850/sub-672850_ses-672850-2023-06-29-19-35-01_behavior+fib.nwb: OK
+2026-12-13 06:38:37,952 [    INFO] [130/385] sub-672850/sub-672850_ses-672850-2023-06-30-17-33-06_behavior+fib.nwb: OK
+2026-12-13 06:38:38,992 [    INFO] [131/385] sub-672850/sub-672850_ses-672850-2023-07-05-20-11-38_behavior+fib.nwb: OK
+2026-12-13 06:38:39,194 [    INFO] [132/385] sub-672850/sub-672850_ses-672850-2023-07-02-17-33-40_behavior+fib.nwb: OK
+2026-12-13 06:38:40,547 [    INFO] [133/385] sub-714116/sub-714116_ses-714116-2024-08-29-11-46-43_behavior.nwb: OK
+2026-12-13 06:38:40,579 [    INFO] [134/385] sub-672850/sub-672850_ses-672850-2023-06-27-18-42-38_behavior+fib.nwb: OK
+2026-12-13 06:38:41,452 [    INFO] [135/385] sub-672850/sub-672850_ses-672850-2023-07-08-20-31-04_behavior+fib.nwb: OK
+2026-12-13 06:38:41,462 [    INFO] [136/385] sub-672850/sub-672850_ses-672850-2023-06-28-17-35-53_behavior+fib.nwb: OK
+2026-12-13 06:38:41,868 [    INFO] [137/385] sub-714116/sub-714116_ses-714116-2024-08-27-11-29-48_behavior.nwb: OK
+2026-12-13 06:38:42,092 [    INFO] [138/385] sub-714116/sub-714116_ses-714116-2024-08-28-12-11-55_behavior.nwb: OK
+2026-12-13 06:38:43,139 [    INFO] [139/385] sub-739977/sub-739977_ses-739977-2024-10-24-12-58-26_behavior.nwb: OK
+2026-12-13 06:38:47,471 [    INFO] [140/385] sub-672850/sub-672850_ses-672850-2023-07-03-17-29-31_behavior+fib.nwb: OK
+2026-12-13 06:38:48,068 [    INFO] [141/385] sub-672850/sub-672850_ses-672850-2023-07-11-20-02-00_behavior+fib.nwb: OK
+2026-12-13 06:38:49,672 [    INFO] [142/385] sub-751181/sub-751181_ses-751181-2025-02-26-11-51-19_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:50,161 [    INFO] [143/385] sub-722832/sub-722832_ses-722832-2024-09-13-11-55-58_behavior.nwb: OK
+2026-12-13 06:38:50,820 [    INFO] [144/385] sub-751181/sub-751181_ses-751181-2025-02-27-11-24-47_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:51,348 [    INFO] [145/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-26-20-26-29_behavior.nwb: OK
+2026-12-13 06:38:52,771 [    INFO] [146/385] sub-751181/sub-751181_ses-751181-2025-02-25-12-12-35_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:53,462 [    INFO] [147/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-05-16-34-46_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:53,857 [    INFO] [148/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-21-18-15-30_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:54,459 [    INFO] [149/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-03-13-58-20_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:54,889 [    INFO] [150/385] sub-785956/sub-785956_ses-785956-2025-05-20-14-15-19_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:55,756 [    INFO] [151/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-29-18-50-00_behavior.nwb: OK
+2026-12-13 06:38:55,797 [    INFO] [152/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-22-17-18-06_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:56,512 [    INFO] [153/385] sub-785956/sub-785956_ses-785956-2025-05-23-13-45-21_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:57,216 [    INFO] [154/385] sub-785956/sub-785956_ses-785956-2025-05-21-13-42-02_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:38:59,792 [    INFO] [155/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-01-17-49-36_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:00,656 [    INFO] [156/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-10-19-16-30_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:00,753 [    INFO] [157/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-14-17-07-51_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:00,770 [    INFO] [158/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-23-17-27-03_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:01,353 [    INFO] [159/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-24-17-54-39_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:01,385 [    INFO] [160/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-09-19-27-26_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:01,482 [    INFO] [161/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-12-18-46-29_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:01,882 [    INFO] [162/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-17-18-06-40_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:03,284 [    INFO] [163/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-04-18-59-47_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:04,247 [    INFO] [164/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-20-18-23-52_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:04,510 [    INFO] [165/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-28-17-53-01_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:04,669 [    INFO] [166/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-11-20-10-59_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:05,190 [    INFO] [167/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-28-17-40-42_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:05,381 [    INFO] [168/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-15-17-52-49_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:05,748 [    INFO] [169/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-09-17-15-10_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:05,821 [    INFO] [170/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-06-18-46-42_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:06,843 [    INFO] [171/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-13-19-35-13_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:07,809 [    INFO] [172/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-19-19-36-48_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:08,114 [    INFO] [173/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-26-18-45-54_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:08,590 [    INFO] [174/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-07-17-58-07_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:09,079 [    INFO] [175/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-24-18-52-34_behavior.nwb: OK
+2026-12-13 06:39:09,345 [    INFO] [176/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-08-19-07-10_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:09,536 [    INFO] [177/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-25-18-53-35_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:09,659 [    INFO] [178/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-02-19-08-52_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:10,657 [    INFO] [179/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-01-19-48-01_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:11,872 [    INFO] [180/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-11-18-58-53_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:12,587 [    INFO] [181/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-02-19-20-50_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:12,699 [    INFO] [182/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-30-18-11-39_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:12,910 [    INFO] [183/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-08-18-43-47_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:13,513 [    INFO] [184/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-27-19-15-29_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:13,600 [    INFO] [185/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-31-18-40-52_behavior.nwb: OK
+2026-12-13 06:39:14,021 [    INFO] [186/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-30-18-30-24_behavior.nwb: OK
+2026-12-13 06:39:14,734 [    INFO] [187/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-07-17-38-21_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:15,530 [    INFO] [188/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-10-19-15-51_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:16,353 [    INFO] [189/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-27-19-23-36_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:16,469 [    INFO] [190/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-18-19-52-39_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:16,491 [    INFO] [191/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-03-20-26-34_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:17,233 [    INFO] [192/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-16-18-17-09_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:17,252 [    INFO] [193/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-04-14-29-20_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:17,946 [    INFO] [194/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-29-17-36-37_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:17,979 [    INFO] [195/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-03-25-18-44-20_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:19,307 [    INFO] [196/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-04-05-19-25-39_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:19,759 [    INFO] [197/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-26-14-44-03_behavior.nwb: OK
+2026-12-13 06:39:20,342 [    INFO] [198/385] sub-ZS062/sub-ZS062_ses-ZS062-2021-05-06-15-46-14_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:20,426 [    INFO] [199/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-23-14-57-50_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:20,437 [    INFO] [200/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-25-14-40-45_behavior.nwb: OK
+2026-12-13 06:39:20,504 [    INFO] [201/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-27-15-12-43_behavior.nwb: OK
+2026-12-13 06:39:21,707 [    INFO] [202/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-24-15-38-10_behavior.nwb: OK
+2026-12-13 06:39:21,848 [    INFO] [203/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-27-16-03-00_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:22,020 [    INFO] [204/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-28-14-00-12_behavior.nwb: OK
+2026-12-13 06:39:23,421 [    INFO] [205/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-31-14-32-51_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:24,420 [    INFO] [206/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-19-14-42-16_behavior.nwb: OK
+2026-12-13 06:39:24,512 [    INFO] [207/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-28-14-18-58_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:24,580 [    INFO] [208/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-01-14-17-46_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:24,807 [    INFO] [209/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-14-14-51-04_behavior.nwb: OK
+2026-12-13 06:39:25,631 [    INFO] [210/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-06-14-30-26_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:25,699 [    INFO] [211/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-22-15-11-25_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:25,733 [    INFO] [212/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-20-14-50-03_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:26,176 [    INFO] [213/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-24-14-22-04_behavior.nwb: OK
+2026-12-13 06:39:28,281 [    INFO] [214/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-11-15-41-45_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:28,337 [    INFO] [215/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-02-15-05-16_behavior.nwb: OK
+2026-12-13 06:39:28,390 [    INFO] [216/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-15-15-29-28_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:28,535 [    INFO] [217/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-04-15-23-14_behavior.nwb: OK
+2026-12-13 06:39:28,914 [    INFO] [218/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-05-14-33-48_behavior.nwb: OK
+2026-12-13 06:39:29,256 [    INFO] [219/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-16-14-50-15_behavior.nwb: OK
+2026-12-13 06:39:29,670 [    INFO] [220/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-08-15-53-36_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:30,203 [    INFO] [221/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-17-15-44-53_behavior.nwb: OK
+2026-12-13 06:39:32,162 [    INFO] [222/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-09-15-53-45_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:32,438 [    INFO] [223/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-18-17-26-19_behavior.nwb: OK
+2026-12-13 06:39:32,618 [    INFO] [224/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-29-14-02-45_behavior.nwb: OK
+2026-12-13 06:39:32,861 [    INFO] [225/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-13-15-43-53_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:32,865 [    INFO] [226/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-03-16-30-45_behavior.nwb: OK
+2026-12-13 06:39:33,018 [    INFO] [227/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-26-13-52-11_behavior.nwb: OK
+2026-12-13 06:39:33,572 [    INFO] [228/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-21-15-58-55_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:33,752 [    INFO] [229/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-12-14-57-43_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:35,457 [    INFO] [230/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-30-14-57-13_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:35,645 [    INFO] [231/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-25-16-22-31_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:35,971 [    INFO] [232/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-07-13-58-21_behavior.nwb: OK
+2026-12-13 06:39:36,145 [    INFO] [233/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-03-29-14-41-57_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:36,146 [    INFO] [234/385] sub-ZS059/sub-ZS059_ses-ZS059-2021-04-10-15-55-11_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:39:43,126 [    INFO] [235/385] sub-669492/sub-669492_ses-669492-2023-07-07-17-52-04_behavior+fib.nwb: OK
+2026-12-13 06:39:43,229 [    INFO] [236/385] sub-669492/sub-669492_ses-669492-2023-07-12-17-52-57_behavior+fib.nwb: OK
+2026-12-13 06:39:43,902 [    INFO] [237/385] sub-669492/sub-669492_ses-669492-2023-06-24-17-28-24_behavior+fib.nwb: OK
+2026-12-13 06:39:44,921 [    INFO] [238/385] sub-669492/sub-669492_ses-669492-2023-07-02-16-02-53_behavior+fib.nwb: OK
+2026-12-13 06:39:45,146 [    INFO] [239/385] sub-669492/sub-669492_ses-669492-2023-07-08-19-35-55_behavior+fib.nwb: OK
+2026-12-13 06:39:45,245 [    INFO] [240/385] sub-669492/sub-669492_ses-669492-2023-07-10-17-03-12_behavior+fib.nwb: OK
+2026-12-13 06:39:45,837 [    INFO] [241/385] sub-669492/sub-669492_ses-669492-2023-07-06-16-39-19_behavior+fib.nwb: OK
+2026-12-13 06:39:46,132 [    INFO] [242/385] sub-669492/sub-669492_ses-669492-2023-07-05-18-51-39_behavior+fib.nwb: OK
+2026-12-13 06:39:52,987 [    INFO] [243/385] sub-669492/sub-669492_ses-669492-2023-07-11-19-01-10_behavior+fib.nwb: OK
+2026-12-13 06:39:53,618 [    INFO] [244/385] sub-669492/sub-669492_ses-669492-2023-06-26-19-14-31_behavior+fib.nwb: OK
+2026-12-13 06:39:53,742 [    INFO] [245/385] sub-669492/sub-669492_ses-669492-2023-07-04-17-17-58_behavior+fib.nwb: OK
+2026-12-13 06:39:54,775 [    INFO] [246/385] sub-669492/sub-669492_ses-669492-2023-07-01-19-25-23_behavior+fib.nwb: OK
+2026-12-13 06:39:55,191 [    INFO] [247/385] sub-669492/sub-669492_ses-669492-2023-07-03-15-55-33_behavior+fib.nwb: OK
+2026-12-13 06:39:55,470 [    INFO] [248/385] sub-669492/sub-669492_ses-669492-2023-06-30-15-51-45_behavior+fib.nwb: OK
+2026-12-13 06:39:55,804 [    INFO] [249/385] sub-669492/sub-669492_ses-669492-2023-06-29-18-28-17_behavior+fib.nwb: OK
+2026-12-13 06:39:56,297 [    INFO] [250/385] sub-669489/sub-669489_ses-669489-2023-07-04-14-24-45_behavior+fib.nwb: OK
+2026-12-13 06:40:02,889 [    INFO] [251/385] sub-669489/sub-669489_ses-669489-2023-07-02-12-49-06_behavior+fib.nwb: OK
+2026-12-13 06:40:03,685 [    INFO] [252/385] sub-669489/sub-669489_ses-669489-2023-07-06-13-50-08_behavior+fib.nwb: OK
+2026-12-13 06:40:04,188 [    INFO] [253/385] sub-669489/sub-669489_ses-669489-2023-07-10-14-24-28_behavior+fib.nwb: OK
+2026-12-13 06:40:04,624 [    INFO] [254/385] sub-669489/sub-669489_ses-669489-2023-07-07-15-15-49_behavior+fib.nwb: OK
+2026-12-13 06:40:05,023 [    INFO] [255/385] sub-669489/sub-669489_ses-669489-2023-07-03-11-31-11_behavior+fib.nwb: OK
+2026-12-13 06:40:05,445 [    INFO] [256/385] sub-669489/sub-669489_ses-669489-2023-07-08-17-24-38_behavior+fib.nwb: OK
+2026-12-13 06:40:06,265 [    INFO] [257/385] sub-669489/sub-669489_ses-669489-2023-06-27-14-20-19_behavior+fib.nwb: OK
+2026-12-13 06:40:06,540 [    INFO] [258/385] sub-669489/sub-669489_ses-669489-2023-07-05-15-44-55_behavior+fib.nwb: OK
+2026-12-13 06:40:13,109 [    INFO] [259/385] sub-669489/sub-669489_ses-669489-2023-07-01-16-31-54_behavior+fib.nwb: OK
+2026-12-13 06:40:13,611 [    INFO] [260/385] sub-669489/sub-669489_ses-669489-2023-07-11-16-43-36_behavior+fib.nwb: OK
+2026-12-13 06:40:13,657 [    INFO] [261/385] sub-669489/sub-669489_ses-669489-2023-06-24-14-56-01_behavior+fib.nwb: OK
+2026-12-13 06:40:14,298 [    INFO] [262/385] sub-669489/sub-669489_ses-669489-2023-06-26-16-23-02_behavior+fib.nwb: OK
+2026-12-13 06:40:15,419 [    INFO] [263/385] sub-669489/sub-669489_ses-669489-2023-06-28-13-10-12_behavior+fib.nwb: OK
+2026-12-13 06:40:15,764 [    INFO] [264/385] sub-669489/sub-669489_ses-669489-2023-06-30-12-51-58_behavior+fib.nwb: OK
+2026-12-13 06:40:16,176 [    INFO] [265/385] sub-669489/sub-669489_ses-669489-2023-07-12-15-26-19_behavior+fib.nwb: OK
+2026-12-13 06:40:16,603 [    INFO] [266/385] sub-669489/sub-669489_ses-669489-2023-06-29-16-16-02_behavior+fib.nwb: OK
+2026-12-13 06:40:17,448 [    INFO] [267/385] sub-739970/sub-739970_ses-739970-2024-10-15-10-04-12_behavior.nwb: OK
+2026-12-13 06:40:18,337 [    INFO] [268/385] sub-739970/sub-739970_ses-739970-2024-10-16-12-15-24_behavior.nwb: OK
+2026-12-13 06:40:19,632 [    INFO] [269/385] sub-717121/sub-717121_ses-717121-2024-06-13-12-21-20_behavior.nwb: OK
+2026-12-13 06:40:19,759 [    INFO] [270/385] sub-717121/sub-717121_ses-717121-2024-06-11-10-23-31_behavior.nwb: OK
+2026-12-13 06:40:20,142 [    INFO] [271/385] sub-763360/sub-763360_ses-763360-2025-04-16-13-29-55_ecephys.nwb: 1 issue
+2026-12-13 06:40:20,393 [    INFO] [272/385] sub-763360/sub-763360_ses-763360-2025-04-15-12-16-29_ecephys.nwb: 1 issue
+2026-12-13 06:40:23,799 [    INFO] [273/385] sub-758018/sub-758018_ses-758018-2025-03-21-11-00-34_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:24,421 [    INFO] [274/385] sub-758018/sub-758018_ses-758018-2025-03-20-11-53-05_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:24,682 [    INFO] [275/385] sub-758018/sub-758018_ses-758018-2025-03-19-11-16-44_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:27,779 [    INFO] [276/385] sub-717121/sub-717121_ses-717121-2024-06-14-10-23-49_behavior.nwb: OK
+2026-12-13 06:40:27,891 [    INFO] [277/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-21-16-15-00_behavior.nwb: OK
+2026-12-13 06:40:28,118 [    INFO] [278/385] sub-717121/sub-717121_ses-717121-2024-06-16-11-45-02_behavior.nwb: OK
+2026-12-13 06:40:30,601 [    INFO] [279/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-26-19-24-52_behavior.nwb: OK
+2026-12-13 06:40:31,196 [    INFO] [280/385] sub-717121/sub-717121_ses-717121-2024-06-15-10-00-58_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:32,987 [    INFO] [281/385] sub-758017/sub-758017_ses-758017-2025-02-04-11-57-38_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:33,626 [    INFO] [282/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-20-16-20-00_behavior.nwb: OK
+2026-12-13 06:40:34,255 [    INFO] [283/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-29-15-15-00_behavior.nwb: OK
+2026-12-13 06:40:34,426 [    INFO] [284/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-22-16-25-00_behavior.nwb: OK
+2026-12-13 06:40:34,516 [    INFO] [285/385] sub-758017/sub-758017_ses-758017-2025-02-07-14-11-08_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:35,291 [    INFO] [286/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-27-17-11-43_behavior.nwb: OK
+2026-12-13 06:40:35,500 [    INFO] [287/385] sub-758017/sub-758017_ses-758017-2025-02-06-11-26-14_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:36,313 [    INFO] [288/385] sub-758017/sub-758017_ses-758017-2025-02-05-11-42-34_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:36,786 [    INFO] [289/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-02-16-30-00_behavior.nwb: OK
+2026-12-13 06:40:38,032 [    INFO] [290/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-26-14-50-00_behavior.nwb: OK
+2026-12-13 06:40:39,709 [    INFO] [291/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-25-16-00-00_behavior.nwb: OK
+2026-12-13 06:40:40,067 [    INFO] [292/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-01-15-30-00_behavior.nwb: OK
+2026-12-13 06:40:40,198 [    INFO] [293/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-29-16-21-37_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:40,579 [    INFO] [294/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-28-15-27-56_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:40,698 [    INFO] [295/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-08-16-55-35_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:40,943 [    INFO] [296/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-16-16-09-11_behavior.nwb: OK
+2026-12-13 06:40:41,013 [    INFO] [297/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-07-15-21-40_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:42,135 [    INFO] [298/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-09-17-07-51_behavior.nwb: OK
+2026-12-13 06:40:43,142 [    INFO] [299/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-11-16-41-30_behavior.nwb: OK
+2026-12-13 06:40:43,774 [    INFO] [300/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-30-16-13-03_behavior.nwb: OK
+2026-12-13 06:40:44,279 [    INFO] [301/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-24-18-50-00_behavior.nwb: OK
+2026-12-13 06:40:44,738 [    INFO] [302/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-31-15-45-00_behavior.nwb: OK
+2026-12-13 06:40:44,941 [    INFO] [303/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-23-18-34-53_behavior.nwb: OK
+2026-12-13 06:40:44,974 [    INFO] [304/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-04-16-30-00_behavior.nwb: OK
+2026-12-13 06:40:45,258 [    INFO] [305/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-25-19-51-06_behavior.nwb: OK
+2026-12-13 06:40:45,274 [    INFO] [306/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-27-16-21-43_behavior.nwb: OK
+2026-12-13 06:40:46,083 [    INFO] [307/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-12-15-57-59_behavior.nwb: OK
+2026-12-13 06:40:46,890 [    INFO] [308/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-03-17-45-00_behavior.nwb: OK
+2026-12-13 06:40:47,652 [    INFO] [309/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-21-19-23-52_behavior.nwb: OK
+2026-12-13 06:40:48,240 [    INFO] [310/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-22-18-30-00_behavior.nwb: OK
+2026-12-13 06:40:48,324 [    INFO] [311/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-14-18-15-27_behavior.nwb: OK
+2026-12-13 06:40:48,816 [    INFO] [312/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-10-16-58-41_behavior.nwb: OK
+2026-12-13 06:40:48,982 [    INFO] [313/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-28-15-16-45_behavior.nwb: OK
+2026-12-13 06:40:49,022 [    INFO] [314/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-04-15-19-06-02_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:40:49,230 [    INFO] [315/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-24-15-40-00_behavior.nwb: OK
+2026-12-13 06:40:49,957 [    INFO] [316/385] sub-ZS060/sub-ZS060_ses-ZS060-2021-03-23-15-15-00_behavior.nwb: OK
+2026-12-13 06:40:58,661 [    INFO] [317/385] sub-699462/sub-699462_ses-699462-2024-01-03-12-05-59_behavior+fib.nwb: OK
+2026-12-13 06:40:59,074 [    INFO] [318/385] sub-699462/sub-699462_ses-699462-2024-01-04-11-39-29_behavior+fib.nwb: OK
+2026-12-13 06:40:59,122 [    INFO] [319/385] sub-699462/sub-699462_ses-699462-2024-01-12-11-40-23_behavior+fib.nwb: OK
+2026-12-13 06:40:59,374 [    INFO] [320/385] sub-699462/sub-699462_ses-699462-2024-01-06-13-39-52_behavior+fib.nwb: OK
+2026-12-13 06:40:59,674 [    INFO] [321/385] sub-699462/sub-699462_ses-699462-2024-01-16-12-10-12_behavior+fib.nwb: OK
+2026-12-13 06:41:00,319 [    INFO] [322/385] sub-699462/sub-699462_ses-699462-2024-01-07-13-20-27_behavior+fib.nwb: OK
+2026-12-13 06:41:00,468 [    INFO] [323/385] sub-699462/sub-699462_ses-699462-2024-01-14-15-41-48_behavior+fib.nwb: OK
+2026-12-13 06:41:00,753 [    INFO] [324/385] sub-699462/sub-699462_ses-699462-2024-01-17-10-36-54_behavior+fib.nwb: OK
+2026-12-13 06:41:06,295 [    INFO] [325/385] sub-781166/sub-781166_ses-781166-2025-05-14-14-18-28_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:07,317 [    INFO] [326/385] sub-781166/sub-781166_ses-781166-2025-05-15-14-20-51_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:07,441 [    INFO] [327/385] sub-781166/sub-781166_ses-781166-2025-05-16-14-16-34_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:07,750 [    INFO] [328/385] sub-781166/sub-781166_ses-781166-2025-05-13-14-04-27_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:09,194 [    INFO] [329/385] sub-699462/sub-699462_ses-699462-2024-01-11-10-59-40_behavior+fib.nwb: OK
+2026-12-13 06:41:10,132 [    INFO] [330/385] sub-699462/sub-699462_ses-699462-2024-01-08-11-59-21_behavior+fib.nwb: OK
+2026-12-13 06:41:10,245 [    INFO] [331/385] sub-699462/sub-699462_ses-699462-2024-01-13-15-11-33_behavior+fib.nwb: OK
+2026-12-13 06:41:11,137 [    INFO] [332/385] sub-699462/sub-699462_ses-699462-2024-01-09-11-34-51_behavior+fib.nwb: OK
+2026-12-13 06:41:16,667 [    INFO] [333/385] sub-754896/sub-754896_ses-754896-2025-01-03-17-20-19_behavior+fib.nwb: OK
+2026-12-13 06:41:19,590 [    INFO] [334/385] sub-754896/sub-754896_ses-754896-2025-01-08-16-03-27_behavior+fib.nwb: OK
+2026-12-13 06:41:20,354 [    INFO] [335/385] sub-754896/sub-754896_ses-754896-2025-01-06-16-37-09_behavior+fib.nwb: OK
+2026-12-13 06:41:20,867 [    INFO] [336/385] sub-754896/sub-754896_ses-754896-2025-01-07-14-08-54_behavior+fib.nwb: OK
+2026-12-13 06:41:21,791 [    INFO] [337/385] sub-754896/sub-754896_ses-754896-2025-01-04-17-25-58_behavior+fib.nwb: OK
+2026-12-13 06:41:21,886 [    INFO] [338/385] sub-754896/sub-754896_ses-754896-2025-01-02-00-00-00_behavior+fib.nwb: OK
+2026-12-13 06:41:22,146 [    INFO] [339/385] sub-749624/sub-749624_ses-749624-2025-01-07-11-08-11_behavior+fib.nwb: OK
+2026-12-13 06:41:22,326 [    INFO] [340/385] sub-754896/sub-754896_ses-754896-2025-01-09-16-22-47_behavior+fib.nwb: OK
+2026-12-13 06:41:27,658 [    INFO] [341/385] sub-749624/sub-749624_ses-749624-2025-01-03-13-20-28_behavior+fib.nwb: OK
+2026-12-13 06:41:28,147 [    INFO] [342/385] sub-751766/sub-751766_ses-751766-2025-02-15-12-08-11_behavior.nwb: OK
+2026-12-13 06:41:29,839 [    INFO] [343/385] sub-749624/sub-749624_ses-749624-2025-01-02-13-30-36_behavior+fib.nwb: OK
+2026-12-13 06:41:31,580 [    INFO] [344/385] sub-749624/sub-749624_ses-749624-2025-01-09-12-39-56_behavior+fib.nwb: OK
+2026-12-13 06:41:31,652 [    INFO] [345/385] sub-749624/sub-749624_ses-749624-2025-01-04-12-44-49_behavior+fib.nwb: OK
+2026-12-13 06:41:33,694 [    INFO] [346/385] sub-784803/sub-784803_ses-784803-2025-07-03-13-55-13_behavior.nwb: OK
+2026-12-13 06:41:34,147 [    INFO] [347/385] sub-751766/sub-751766_ses-751766-2025-02-14-11-37-11_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:34,392 [    INFO] [348/385] sub-751766/sub-751766_ses-751766-2025-02-13-11-31-21_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:34,733 [    INFO] [349/385] sub-751766/sub-751766_ses-751766-2025-02-11-11-53-38_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:40,568 [    INFO] [350/385] sub-784803/sub-784803_ses-784803-2025-07-02-13-41-41_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:42,999 [    INFO] [351/385] sub-784803/sub-784803_ses-784803-2025-07-01-13-58-26_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:43,545 [    INFO] [352/385] sub-784806/sub-784806_ses-784806-2025-06-20-13-39-16_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:43,831 [    INFO] [353/385] sub-784806/sub-784806_ses-784806-2025-06-17-14-59-23_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:45,449 [    INFO] [354/385] sub-784806/sub-784806_ses-784806-2025-06-18-13-39-50_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:41:45,692 [    INFO] [355/385] sub-701707/sub-701707_ses-701707-2024-01-03-16-52-16_behavior+fib.nwb: OK
+2026-12-13 06:41:45,707 [    INFO] [356/385] sub-701707/sub-701707_ses-701707-2024-01-17-15-22-21_behavior+fib.nwb: OK
+2026-12-13 06:41:46,144 [    INFO] [357/385] sub-701707/sub-701707_ses-701707-2024-01-06-16-29-23_behavior+fib.nwb: OK
+2026-12-13 06:41:48,702 [    INFO] [358/385] sub-716325/sub-716325_ses-716325-2024-05-29-10-33-32_behavior.nwb: OK
+2026-12-13 06:41:51,517 [    INFO] [359/385] sub-701707/sub-701707_ses-701707-2024-01-12-14-53-55_behavior+fib.nwb: OK
+2026-12-13 06:41:54,047 [    INFO] [360/385] sub-701707/sub-701707_ses-701707-2024-01-05-14-41-22_behavior+fib.nwb: OK
+2026-12-13 06:41:54,219 [    INFO] [361/385] sub-716325/sub-716325_ses-716325-2024-06-01-09-25-37_behavior.nwb: OK
+2026-12-13 06:41:54,821 [    INFO] [362/385] sub-701707/sub-701707_ses-701707-2024-01-14-18-00-04_behavior+fib.nwb: OK
+2026-12-13 06:41:55,349 [    INFO] [363/385] sub-701707/sub-701707_ses-701707-2023-12-22-15-14-39_behavior+fib.nwb: OK
+2026-12-13 06:41:55,657 [    INFO] [364/385] sub-701707/sub-701707_ses-701707-2024-01-04-16-39-43_behavior+fib.nwb: OK
+2026-12-13 06:41:56,171 [    INFO] [365/385] sub-701707/sub-701707_ses-701707-2023-12-21-13-37-55_behavior+fib.nwb: OK
+2026-12-13 06:41:56,337 [    INFO] [366/385] sub-701707/sub-701707_ses-701707-2024-01-13-18-07-21_behavior+fib.nwb: OK
+2026-12-13 06:41:58,892 [    INFO] [367/385] sub-716325/sub-716325_ses-716325-2024-05-31-10-31-14_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:42:04,723 [    INFO] [368/385] sub-699472/sub-699472_ses-699472-2024-01-07-14-33-13_behavior+fib.nwb: OK
+2026-12-13 06:42:05,435 [    INFO] [369/385] sub-699472/sub-699472_ses-699472-2024-01-06-14-52-56_behavior+fib.nwb: OK
+2026-12-13 06:42:06,465 [    INFO] [370/385] sub-699472/sub-699472_ses-699472-2024-01-14-16-58-42_behavior+fib.nwb: OK
+2026-12-13 06:42:06,858 [    INFO] [371/385] sub-699472/sub-699472_ses-699472-2024-01-13-16-41-33_behavior+fib.nwb: OK
+2026-12-13 06:42:07,028 [    INFO] [372/385] sub-699472/sub-699472_ses-699472-2024-01-03-15-13-23_behavior+fib.nwb: OK
+2026-12-13 06:42:07,382 [    INFO] [373/385] sub-699472/sub-699472_ses-699472-2024-01-11-13-08-25_behavior+fib.nwb: OK
+2026-12-13 06:42:07,618 [    INFO] [374/385] sub-699472/sub-699472_ses-699472-2023-12-22-10-25-19_behavior+fib.nwb: OK
+2026-12-13 06:42:10,057 [    INFO] [375/385] sub-699472/sub-699472_ses-699472-2024-01-04-15-04-09_behavior+fib.nwb: OK
+2026-12-13 06:42:14,981 [    INFO] [376/385] sub-699472/sub-699472_ses-699472-2023-12-21-11-59-56_behavior+fib.nwb: OK
+2026-12-13 06:42:16,114 [    INFO] [377/385] sub-699472/sub-699472_ses-699472-2024-01-10-13-36-09_behavior+fib.nwb: OK
+2026-12-13 06:42:17,657 [    INFO] [378/385] sub-699472/sub-699472_ses-699472-2024-01-17-13-42-09_behavior+fib.nwb: OK
+2026-12-13 06:42:17,722 [    INFO] [379/385] sub-699472/sub-699472_ses-699472-2024-01-05-12-52-27_behavior+fib.nwb: OK
+2026-12-13 06:42:17,789 [    INFO] [380/385] sub-724172/sub-724172_ses-724172-2024-10-01-11-20-11_behavior.nwb: OK
+2026-12-13 06:42:18,658 [    INFO] [381/385] sub-724172/sub-724172_ses-724172-2024-10-03-11-02-53_behavior.nwb: OK
+2026-12-13 06:42:18,735 [    INFO] [382/385] sub-699472/sub-699472_ses-699472-2024-01-09-13-30-56_behavior+fib.nwb: OK
+2026-12-13 06:42:19,090 [    INFO] [383/385] sub-699472/sub-699472_ses-699472-2024-01-08-13-49-33_behavior+fib.nwb: OK
+2026-12-13 06:42:19,293 [    INFO] [384/385] sub-699472/sub-699472_ses-699472-2024-01-02-13-53-59_behavior+fib.nwb: OK
+2026-12-13 06:42:21,091 [    INFO] [385/385] sub-699472/sub-699472_ses-699472-2024-01-12-12-53-40_behavior+fib.nwb: OK
+2026-12-13 06:42:22,654 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 550
+By severity:
+  WARNING: 165
+  INFO: 385
+By validator:
+  dandi: 385
+  nwbinspector: 165
+By standard:
+  DANDI-LAYOUT: 385
+  N/A: 165
+2026-12-13 06:42:22,656 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.36.12Z-3892.log
+2026-12-13 06:42:23,348 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.42.23Z-87442.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
